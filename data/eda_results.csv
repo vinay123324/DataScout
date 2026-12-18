@@ -1,0 +1,133 @@
+﻿section,item,value
+overview,n_companies,150
+overview,n_rows,150
+overview,n_cols,14
+overview_missing_values,Website,142
+overview_missing_values,Hourly_Rate,22
+overview_missing_values,Founded_Year,3
+overview_missing_values,Location,1
+overview_missing_values,Hourly_Rate_Min,43
+overview_missing_values,Hourly_Rate_Max,23
+rating,mean_rating,4.919
+rating,median_rating,5.0
+rating,rating_std,0.223
+rating,rating_min,3.0
+rating,rating_max,5.0
+rating_distribution,<3.5,1
+rating_distribution,3.5-3.9,1
+rating_distribution,4.0-4.4,1
+rating_distribution,4.5-4.7,10
+rating_distribution,4.8-5.0,137
+top_rated_companies,"ITELENCE | 5.0 | 3 | Warsaw, Poland",
+top_rated_companies,"Indium | 5.0 | 1 | Cupertino, United States",
+top_rated_companies,"Edvantis | 5.0 | 26 | Rzeszow, Poland",
+top_rated_companies,"InData Labs | 5.0 | 1 | Nicosia, Cyprus",
+top_rated_companies,"Data Never Lies | 5.0 | 7 | London, United Kingdom",
+bottom_rated_companies,"CodeCoda Ltd | 3.0 | 2 | Plovdiv, Bulgaria",
+bottom_rated_companies,"Lifewood Data Technology | 3.5 | 1 | Hong Kong, China",
+bottom_rated_companies,"Inmov | 4.4 | 3 | Miami, United States",
+bottom_rated_companies,"Saxon AI | 4.5 | 1 | Hyderabad, India",
+bottom_rated_companies,"Appinventiv Technologies | 4.6 | 24 | Noida, India",
+reviews,mean_reviews,12.89
+reviews,median_reviews,5.0
+reviews,max_reviews,102
+reviews,rating_review_pearson,0.013
+reviews,rating_review_spearman,-0.27
+most_reviewed_companies,"SoluLab | 4.9 | 102 | Los Angeles, United States",
+most_reviewed_companies,"Inoxoft | 4.9 | 93 | Philadelphia, United States",
+most_reviewed_companies,"AIMLEAP - Outsource Bigdata | 4.9 | 64 | NYC, United States",
+most_reviewed_companies,"DreamzTech Solutions | 4.9 | 60 | Tempe, United States",
+most_reviewed_companies,"Closeloop Technologies | 4.9 | 60 | Mountain View, United States",
+most_reviewed_companies,"ScalaCode | 5.0 | 52 | Noida, India",
+most_reviewed_companies,"QServices INC | 5.0 | 45 | Mohali, India",
+most_reviewed_companies,"Tallium Inc. | 5.0 | 43 | Rzeszow, Poland",
+most_reviewed_companies,"Cyber Infrastructure Inc. | 4.9 | 42 | Indore, India",
+most_reviewed_companies,"Ontik Technology | 5.0 | 39 | Dhaka, Bangladesh",
+geography,n_countries,28
+geography,n_cities,94
+top_countries,United States,47
+top_countries,India,37
+top_countries,Ukraine,11
+top_countries,Poland,8
+top_countries,UAE,5
+top_countries,Canada,5
+top_countries,United Kingdom,4
+top_countries,South Africa,3
+top_countries,Vietnam,3
+top_countries,Germany,3
+top_cities,NYC,9
+top_cities,Warsaw,5
+top_cities,Noida,5
+top_cities,Indore,5
+top_cities,Lviv,4
+top_cities,Kyiv,4
+top_cities,Pune,4
+top_cities,London,3
+top_cities,Laguna Beach,3
+top_cities,Toronto,3
+pricing,most_common_rate,$25 - $49/hr
+pricing,most_common_rate_count,63
+pricing,n_with_rate,128
+pricing,rate_min_mean,43.2
+pricing,rate_max_mean,66.7
+hourly_rate_counts,$25 - $49/hr,63
+hourly_rate_counts,$50 - $99/hr,33
+hourly_rate_counts,< $25/hr,21
+hourly_rate_counts,$100 - $149/hr,8
+hourly_rate_counts,$150 - $199/hr,2
+hourly_rate_counts,$300+/hr,1
+employee_size,most_common_size,50 - 249
+employee_size_counts,50 - 249,63
+employee_size_counts,10 - 49,45
+employee_size_counts,250 - 999,23
+employee_size_counts,"1,000 - 9,999",11
+employee_size_counts,2 - 9,8
+correlation_matrix,"('Rating', 'Rating')",1.0
+correlation_matrix,"('Rating', 'Reviews')",0.013
+correlation_matrix,"('Rating', 'Founded_Year')",0.134
+correlation_matrix,"('Rating', 'Hourly_Rate_Min')",0.126
+correlation_matrix,"('Rating', 'Hourly_Rate_Max')",0.154
+correlation_matrix,"('Rating', 'Employee_Size_Min')",-0.152
+correlation_matrix,"('Rating', 'Employee_Size_Max')",-0.147
+correlation_matrix,"('Reviews', 'Rating')",0.013
+correlation_matrix,"('Reviews', 'Reviews')",1.0
+correlation_matrix,"('Reviews', 'Founded_Year')",-0.164
+correlation_matrix,"('Reviews', 'Hourly_Rate_Min')",-0.204
+correlation_matrix,"('Reviews', 'Hourly_Rate_Max')",-0.213
+correlation_matrix,"('Reviews', 'Employee_Size_Min')",0.066
+correlation_matrix,"('Reviews', 'Employee_Size_Max')",0.034
+correlation_matrix,"('Founded_Year', 'Rating')",0.134
+correlation_matrix,"('Founded_Year', 'Reviews')",-0.164
+correlation_matrix,"('Founded_Year', 'Founded_Year')",1.0
+correlation_matrix,"('Founded_Year', 'Hourly_Rate_Min')",-0.015
+correlation_matrix,"('Founded_Year', 'Hourly_Rate_Max')",0.078
+correlation_matrix,"('Founded_Year', 'Employee_Size_Min')",-0.448
+correlation_matrix,"('Founded_Year', 'Employee_Size_Max')",-0.362
+correlation_matrix,"('Hourly_Rate_Min', 'Rating')",0.126
+correlation_matrix,"('Hourly_Rate_Min', 'Reviews')",-0.204
+correlation_matrix,"('Hourly_Rate_Min', 'Founded_Year')",-0.015
+correlation_matrix,"('Hourly_Rate_Min', 'Hourly_Rate_Min')",1.0
+correlation_matrix,"('Hourly_Rate_Min', 'Hourly_Rate_Max')",0.973
+correlation_matrix,"('Hourly_Rate_Min', 'Employee_Size_Min')",0.071
+correlation_matrix,"('Hourly_Rate_Min', 'Employee_Size_Max')",0.053
+correlation_matrix,"('Hourly_Rate_Max', 'Rating')",0.154
+correlation_matrix,"('Hourly_Rate_Max', 'Reviews')",-0.213
+correlation_matrix,"('Hourly_Rate_Max', 'Founded_Year')",0.078
+correlation_matrix,"('Hourly_Rate_Max', 'Hourly_Rate_Min')",0.973
+correlation_matrix,"('Hourly_Rate_Max', 'Hourly_Rate_Max')",1.0
+correlation_matrix,"('Hourly_Rate_Max', 'Employee_Size_Min')",-0.02
+correlation_matrix,"('Hourly_Rate_Max', 'Employee_Size_Max')",-0.016
+correlation_matrix,"('Employee_Size_Min', 'Rating')",-0.152
+correlation_matrix,"('Employee_Size_Min', 'Reviews')",0.066
+correlation_matrix,"('Employee_Size_Min', 'Founded_Year')",-0.448
+correlation_matrix,"('Employee_Size_Min', 'Hourly_Rate_Min')",0.071
+correlation_matrix,"('Employee_Size_Min', 'Hourly_Rate_Max')",-0.02
+correlation_matrix,"('Employee_Size_Min', 'Employee_Size_Min')",1.0
+correlation_matrix,"('Employee_Size_Min', 'Employee_Size_Max')",0.981
+correlation_matrix,"('Employee_Size_Max', 'Rating')",-0.147
+correlation_matrix,"('Employee_Size_Max', 'Reviews')",0.034
+correlation_matrix,"('Employee_Size_Max', 'Founded_Year')",-0.362
+correlation_matrix,"('Employee_Size_Max', 'Hourly_Rate_Min')",0.053
+correlation_matrix,"('Employee_Size_Max', 'Hourly_Rate_Max')",-0.016
+correlation_matrix,"('Employee_Size_Max', 'Employee_Size_Min')",0.981
+correlation_matrix,"('Employee_Size_Max', 'Employee_Size_Max')",1.0

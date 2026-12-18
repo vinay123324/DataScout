@@ -1,0 +1,94 @@
+================================================================
+DATASCOUT - EXPLORATORY DATA ANALYSIS SUMMARY
+Generated : 2026-12-18 23:11:09
+================================================================
+
+DATASET OVERVIEW
+----------------------------------------------------------------
+Companies analysed : 150
+Rows x Columns     : 150 x 14
+
+RATING ANALYSIS
+----------------------------------------------------------------
+Mean rating : 4.92   Median : 5.00   Std. dev. : 0.22
+Range       : 3.0 - 5.0
+Highest-rated companies:
+   Company_Name  Rating  Reviews                 Location
+       ITELENCE     5.0        3           Warsaw, Poland
+         Indium     5.0        1 Cupertino, United States
+       Edvantis     5.0       26          Rzeszow, Poland
+    InData Labs     5.0        1          Nicosia, Cyprus
+Data Never Lies     5.0        7   London, United Kingdom
+
+REVIEW ANALYSIS
+----------------------------------------------------------------
+Mean reviews : 12.9   Median : 5   Max : 102
+Rating vs Reviews correlation (Pearson) : 0.013
+Most-reviewed companies:
+               Company_Name  Rating  Reviews                     Location
+                    SoluLab     4.9      102   Los Angeles, United States
+                    Inoxoft     4.9       93  Philadelphia, United States
+AIMLEAP - Outsource Bigdata     4.9       64           NYC, United States
+       DreamzTech Solutions     4.9       60         Tempe, United States
+     Closeloop Technologies     4.9       60 Mountain View, United States
+
+GEOGRAPHICAL ANALYSIS
+----------------------------------------------------------------
+Countries represented : 28
+Cities represented    : 94
+Top 10 countries:
+Country
+United States     47
+India             37
+Ukraine           11
+Poland             8
+UAE                5
+Canada             5
+United Kingdom     4
+South Africa       3
+Vietnam            3
+Germany            3
+
+PRICING ANALYSIS
+----------------------------------------------------------------
+Companies with rate info : 128
+Hourly rate categories:
+Hourly_Rate
+$25 - $49/hr      63
+$50 - $99/hr      33
+< $25/hr          21
+$100 - $149/hr     8
+$150 - $199/hr     2
+$300+/hr           1
+
+EMPLOYEE SIZE ANALYSIS
+----------------------------------------------------------------
+Size categories:
+Employee_Size
+50 - 249         63
+10 - 49          45
+250 - 999        23
+1,000 - 9,999    11
+2 - 9             8
+
+================================================================
+ANSWERS TO BUSINESS QUESTIONS
+================================================================
+
+Q1. Highest ratings?        -> ITELENCE (5.0/5.0); mean rating is 4.92 across all firms.
+Q2. Most customer reviews?  -> SoluLab (102 reviews).
+Q3. Most companies?         -> United States leads with 47 listings (31.3% of the dataset).
+Q4. Average rating?         -> 4.92/5.0.
+Q5. Most common rate band?  -> $25 - $49/hr (63 companies).
+Q6. Size pattern?           -> '50 - 249' is the dominant category; mid-size firms clearly outnumber very small and enterprise-scale ones.
+
+KEY INSIGHTS
+----------------------------------------------------------------
+* Ratings are heavily skewed high (mean 4.92, median 5.00); treat them as relative signals, not absolute quality measures.
+* Supply is concentrated: United States and India together account for a large share of listings.
+* Pricing clusters at the low-mid end ($25 - $49/hr), suggesting most listed firms compete on cost rather than premium rates.
+* Rating and review count show only a weak association (r = 0.01) - popularity (reviews) and satisfaction (rating) are different signals.
+
+================================================================
+END OF SUMMARY
+================================================================
