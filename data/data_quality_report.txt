@@ -1,0 +1,52 @@
+============================================================
+DATASCOUT - DATA QUALITY REPORT
+Generated : 2026-12-18 22:46:13
+============================================================
+
+RECORD COUNTS
+------------------------------------------------------------
+Original records loaded      : 150
+Duplicate records removed    : 0
+Rows dropped (core fields)   : 0
+Final clean records          : 150
+
+MISSING VALUES (final dataset)
+------------------------------------------------------------
+         column  missing  pct_missing
+        Website      142        94.67
+    Hourly_Rate       22        14.67
+   Founded_Year        3         2.00
+       Location        1         0.67
+Hourly_Rate_Min       43        28.67
+Hourly_Rate_Max       23        15.33
+
+VALIDATION ISSUES (impossible values reset to missing)
+------------------------------------------------------------
+  rows_missing_core_fields      : 0
+  invalid_website_urls          : 142
+  invalid_profile_urls          : 0
+  invalid_ratings               : 0
+  invalid_review_counts         : 0
+  invalid_founded_years         : 0
+  invalid_employee_sizes        : 0
+
+FINAL COLUMN DATA TYPES
+------------------------------------------------------------
+Company_Name             str
+Website                  str
+Profile_URL              str
+Rating               float64
+Reviews                Int64
+Hourly_Rate              str
+Employee_Size            str
+Founded_Year           Int64
+Location                 str
+Description              str
+Hourly_Rate_Min        Int64
+Hourly_Rate_Max        Int64
+Employee_Size_Min      Int64
+Employee_Size_Max      Int64
+
+============================================================
+END OF REPORT
+============================================================
