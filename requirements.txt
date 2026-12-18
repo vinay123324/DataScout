@@ -1,0 +1,11 @@
+# Core data handling
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Data visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
