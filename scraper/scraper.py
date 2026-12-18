@@ -173,13 +173,16 @@ def parse_company_card(card, base_url=BASE_URL):
     if not company_name:
         return None
 
-    # External website: prefer the logo link, fall back to 'Visit Website'
+    # External website: prefer the logo link, fall back to 'Visit Website'.
+    # GoodFirms links internally to '/company/<slug>' when a firm has not
+    # published an external site - treat that as "no website" (None).
     website = None
     if logo_link and logo_link.get("href"):
-        website = logo_link["href"].split("?")[0]  # strip tracking params
+        href = logo_link["href"]
+        website = None if href.startswith("/") else href.split("?")[0]
     else:
         visit = card.select_one("a.visit-website.web-url")
-        if visit and visit.get("href"):
+        if visit and visit.get("href") and not visit["href"].startswith("/"):
             website = visit["href"]
 
     # Internal profile URL (resolve relative -> absolute, drop #fragment)
